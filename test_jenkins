@@ -1,0 +1,8 @@
+def call(string repo.url, sting branch_name, string credit
+    echo "cloning the repo from $(repo_url} and $}branch name}"
+    if (creds){git branch: branch_name, url:repo_url, credentiaalsid: creds
+    }
+    else{
+    git branch: brnach_name, url:repo_url
+    }
+}
